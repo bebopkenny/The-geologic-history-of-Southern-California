@@ -254,6 +254,12 @@ input:focus-visible {
   margin: 0;
 }
 
+@media (max-width: 30rem) {
+  .timeline {
+    grid-template-columns: 1fr;
+  }
+}
+
 .timeline button {
   font: inherit;
   color: var(--forest);
