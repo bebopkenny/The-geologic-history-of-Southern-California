@@ -19,7 +19,7 @@ const ccBySa = (v) => `https://creativecommons.org/licenses/by-sa/${v}/`
 const ccBy = (v) => `https://creativecommons.org/licenses/by/${v}/`
 const cc0 = 'https://creativecommons.org/publicdomain/zero/1.0/'
 
-// every photo on the site, with its credit; the Sources tab lists them all from here
+// every photo on the site, with the credit shown under it
 export const images = {
   carrizoPlain: {
     src: carrizoPlain,

@@ -1,5 +1,3 @@
-import { images } from '../images.js'
-
 const doi = (d) => `https://doi.org/${d}`
 
 // APA style; journal articles get journal/volume/issue/pages, everything else a plain `where`
@@ -120,7 +118,7 @@ const refs = [
     url: doi('10.1130/0091-7613(1994)022<0491:MCROTW>2.3.CO;2'),
   },
   {
-    who: 'O’Keefe, F. R., Dunn, R. E., Weitzel, E. M., Waters, M. R., Martinez, L. N., Binder, W. J., Southon, J. R., Cohen, J. E., Meachen, J. A., DeSantis, L. R. G., Kirby, M. E., Ghezzo, E., Coltrain, J. B., Fuller, B. T., Farrell, A. B., Takeuchi, G. T., MacDonald, G., Davis, E. B., & Lindsey, E. L.',
+    who: 'O’Keefe, F. R., et al.',
     year: 2023,
     title: 'Pre–Younger Dryas megafaunal extirpation at Rancho La Brea linked to fire-driven state shift',
     journal: 'Science',
@@ -234,7 +232,7 @@ export default function Sources() {
     <>
       <p className="lede">
         Every fact on this site is cited in the text by author and year and listed here. Every photo and map not made
-        for this site is credited under it and again in the image list below.
+        for this site is credited directly under it.
       </p>
 
       <h3>References</h3>
@@ -254,15 +252,6 @@ export default function Sources() {
         ))}
       </ul>
 
-      <h3>Images</h3>
-      <ul className="refs">
-        {Object.values(images).map((img) => (
-          <li key={img.creditUrl}>
-            {img.caption.split('. ')[0].replace(/\.$/, '')}. {img.kind || 'Photo'} by {img.credit},{' '}
-            {img.license}. <a href={img.creditUrl}>Wikimedia Commons file page</a>
-          </li>
-        ))}
-      </ul>
       <p>
         The era timeline on the Home tab and interactive figures 1 and 2 were drawn for this site from the cited data.
       </p>
