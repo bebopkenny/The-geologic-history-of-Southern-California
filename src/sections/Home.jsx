@@ -56,9 +56,10 @@ export default function Home({ open }) {
         <li>What does this history mean for the earthquakes Southern California still faces?</li>
       </ul>
 
-      <h3>Timeline of the four eras</h3>
+      <h3>The four eras as rock layers</h3>
       <p>
-        Dates are in millions of years ago, which geologists shorten to Ma. Each era opens its own tab, and the{' '}
+        Like layers of rock, the youngest era is on top and the oldest is at the bottom. Click a layer to open its tab.
+        The{' '}
         <a
           href="#panel-evidence"
           onClick={(e) => {
@@ -71,7 +72,7 @@ export default function Home({ open }) {
         tab explains the evidence behind the dates.
       </p>
       <ol className="timeline">
-        {eras.map((era) => (
+        {[...eras].reverse().map((era) => (
           <li key={era.id}>
             <button onClick={() => open(era.id)}>
               <span className="when">{era.when}</span>
