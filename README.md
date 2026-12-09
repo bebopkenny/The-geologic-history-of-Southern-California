@@ -4,7 +4,7 @@ A small site walking through how Southern California's landscape formed, from th
 
 Live site: https://bebopkenny.github.io/The-geologic-history-of-Southern-California/
 
-The site has seven tabs: Home, How We Know, Before the San Andreas, Birth of the Transform Boundary, Building the Ranges and the LA Basin, Ice Age to Today, and Sources. `narration-script.md` has what to say on each tab for the narrated version.
+The site has seven tabs: Home, How We Know, Before the San Andreas, Birth of the Transform Boundary, Building the Ranges and the LA Basin, Ice Age to Today, and Sources.
 
 ## Running it locally
 
